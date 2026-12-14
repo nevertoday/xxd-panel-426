@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 426｜Crayon Whisper: keeps the photograph in the upper half and turns its main subject into a rounded, uncoloured form drawn with a wobbly black crayon line on warm ivory below, with one vivid off-register colour patch. Small centered lettering frames the drawing like a picture-book title page, with broad empty margins and a tender line addressed to the person in the photo. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-426 or asks for a naive crayon drawing, a warm picture-book poster, or a photo paired with a simple line drawing and one bright accent.",
+  "short_description": "蜡笔心语：把照片主体画成留白线描，只点染一处鲜亮色",
+  "zh-CN": {
+    "name": "蜡笔心语",
+    "tagline": "保留上方照片，把主体画成暖白纸上的单线蜡笔图，并点染一处亮色。",
+    "look": "上半保留照片原有的真实摄影风貌，下半换成暖象牙白底色。主体被概括成圆润的大形，以颤动的黑色蜡笔线描出，内部留白，只在一处用取自照片鲜明色彩的蜡笔错位涂满。画面上下居中平衡，图文集中在下半中央，四周留出明显空白，旁边散落少量同笔小符号。顶部有小标题和更小的副题，副题带一个英文词；底部两行小字像一句对照片里那个人说的心声。",
+    "traits": [
+      "颤动蜡笔线",
+      "暖象牙白底",
+      "留白主体",
+      "单处鲜亮点染",
+      "绘本式小字"
+    ],
+    "good": [
+      "主体轮廓简单清楚的单件物品：一扇门、一个杯子、一把椅子",
+      "形状鲜明的食物或花：布丁、郁金香、单枝花",
+      "主体明确的人或动物：背影、坐着的猫"
+    ],
+    "poor": [
+      "主体繁多、难以概括成一个圆润大形的拥挤场景",
+      "依赖照片细节或真实质感才能辨认的复杂机器",
+      "要求彩色填满主体、写实描摹或加入大量文字的画面"
+    ]
+  },
+  "en": {
+    "name": "Crayon Whisper",
+    "tagline": "Keeps the photo above and redraws its subject below in loose crayon lines with one bright accent.",
+    "look": "The upper half keeps its photographic look, while the lower half sits on warm ivory. The main subject becomes a single rounded form in a wobbly black crayon line, left uncoloured except for one vivid detail scribbled beyond its outline in a hue from the photo. The drawing and lettering gather around the lower centre, balanced on the central axis with broad margins and a few stray marks nearby. A small title and smaller subtitle sit above the drawing, with one English word paired in the subtitle; two small lines below read like a heartfelt thought addressed to the person in the photograph.",
+    "traits": [
+      "Wobbly crayon line",
+      "Warm ivory ground",
+      "Uncoloured forms",
+      "Single bright accent",
+      "Picture-book lettering"
+    ],
+    "good": [
+      "A single clear object such as a door, cup or chair",
+      "Distinctive food or flowers such as pudding or tulips",
+      "A clearly framed person or animal, such as a back view or seated cat"
+    ],
+    "poor": [
+      "Crowded scenes with too many subjects to reduce to one rounded form",
+      "Complex machinery that depends on photographic detail",
+      "Requests for fully coloured subjects, realistic rendering or extensive text"
+    ]
+  },
+  "ja": {
+    "name": "クレヨンのひとこと",
+    "tagline": "写真を上に残し、下には主体を揺れるクレヨン線で描き、一か所だけ鮮やかに彩ります。",
+    "look": "上半分には写真らしい姿を残し、下半分を温かなアイボリーの地にします。主役は丸みのあるひとつの形にまとめ、揺れる黒いクレヨン線で描きます。中は塗らず、写真の鮮やかな色を一か所だけ線からはみ出すように塗ります。絵と文字は下半分の中央に集まり、軸を中心に整え、周囲には広い余白と少しの小さな印を残します。上には小さな題とさらに小さな副題を置き、副題には英単語をひとつ添えます。下の二行は、写真の人物に語りかける心の声のように見えます。",
+    "traits": [
+      "揺れるクレヨン線",
+      "温かなアイボリー地",
+      "塗らない主体",
+      "一か所の鮮やかな色",
+      "絵本のような文字"
+    ],
+    "good": [
+      "ドア、カップ、椅子など輪郭の明快な一つの物",
+      "プリンやチューリップなど形のはっきりした食べ物や花",
+      "後ろ姿や座った猫など、主役が明確な人や動物"
+    ],
+    "poor": [
+      "一つの丸い形にまとめにくい、物の多い場面",
+      "写真の細部がないと見分けにくい複雑な機械",
+      "主体を全面着色したい、写実的に描きたい、文字を多く入れたい場合"
+    ]
+  },
+  "ko": {
+    "name": "크레용 속마음",
+    "tagline": "사진은 위에 남기고, 아래에는 주체를 흔들리는 크레용 선으로 그려 한 곳만 선명하게 칠합니다.",
+    "look": "위쪽 절반은 사진의 모습을 그대로 간직하고, 아래쪽은 따뜻한 아이보리 바탕으로 바뀝니다. 중심 대상은 둥근 하나의 형태로 단순화해 흔들리는 검은 크레용 선으로 그리며, 내부는 비워 두고 사진에서 가장 선명한 색을 한 부분에만 선 밖으로 삐져나오게 칠합니다. 그림과 글은 아래쪽 중앙에 모이고 중심축을 따라 균형을 이루며, 주변에는 넓은 여백과 작은 표시 몇 개가 남습니다. 위에는 작은 제목과 더 작은 부제가 놓이고, 부제에는 영어 단어 하나가 곁들여집니다. 아래 두 줄은 사진 속 사람에게 건네는 다정한 속마음처럼 보입니다.",
+    "traits": [
+      "흔들리는 크레용 선",
+      "따뜻한 아이보리 바탕",
+      "색을 비운 주체",
+      "한 곳의 선명한 색",
+      "그림책 느낌의 글자"
+    ],
+    "good": [
+      "문이나 컵, 의자처럼 윤곽이 분명한 단일 사물",
+      "푸딩이나 튤립처럼 형태가 뚜렷한 음식과 꽃",
+      "뒷모습이나 앉아 있는 고양이처럼 주체가 분명한 사람과 동물"
+    ],
+    "poor": [
+      "둥근 하나의 형태로 줄이기 어려울 만큼 대상이 많은 장면",
+      "사진의 세부 묘사가 있어야 알아볼 수 있는 복잡한 기계",
+      "주체를 모두 채색하거나 사실적으로 그리거나 글을 많이 넣으려는 경우"
+    ]
+  },
+  "ar": {
+    "name": "همسة الشمع",
+    "tagline": "يُبقي الصورة في الأعلى ويرسم عنصرها في الأسفل بخط شمعي مرتعش ولمسة لون واحدة زاهية.",
+    "look": "يحتفظ النصف العلوي بمظهر الصورة الفوتوغرافي، بينما يستقر النصف السفلي على أرضية عاجية دافئة. يُختزل العنصر الرئيسي إلى شكل واحد مستدير، مرسوم بخط أسود مرتعش كأنه من الشمع، وتظل مساحته الداخلية بلا تلوين إلا تفصيلاً واحداً بلون زاهٍ مأخوذ من الصورة، مرسوماً خارج حدوده قليلاً. يتجمع الرسم والنص حول مركز النصف السفلي بتوازن محوري، مع هوامش واسعة وعلامات صغيرة متناثرة بجواره. في الأعلى عنوان صغير وتحته عنوان فرعي أصغر يرافقه لفظ إنجليزي واحد؛ وفي الأسفل سطران صغيران يبدوان كخاطرة تُقال للشخص في الصورة.",
+    "traits": [
+      "خط شمعي مرتعش",
+      "أرضية عاجية دافئة",
+      "عنصر غير ملون",
+      "لمسة لون واحدة",
+      "حروف بطابع كتاب مصور"
+    ],
+    "good": [
+      "غرض واحد واضح المحيط مثل باب أو كوب أو كرسي",
+      "طعام أو أزهار ذات شكل مميز مثل الحلوى أو التوليب",
+      "شخص أو حيوان واضح مثل شخص من الخلف أو قطة جالسة"
+    ],
+    "poor": [
+      "مشاهد مزدحمة بعناصر يصعب اختزالها إلى شكل واحد مستدير",
+      "آلات معقدة يعتمد تمييزها على تفاصيل الصورة",
+      "طلب تلوين العنصر كله أو رسمه بواقعية أو إضافة نص كثير"
+    ]
+  }
+}

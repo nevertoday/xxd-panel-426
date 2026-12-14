@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 426"
+  short_description: "蜡笔心语：把照片主体画成留白线描，只点染一处鲜亮色"
+  default_prompt: "Use $xxd-panel-426 to turn my photo into Crayon Whisper artwork."
